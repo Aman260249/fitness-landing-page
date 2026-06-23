@@ -1,0 +1,38 @@
+/* 1. Tailwind v4 ko import karo */
+@import "tailwindcss";
+
+/* 2. Google Fonts import karo */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@500;600;700&display=swap');
+
+/* 3. Tailwind v4 ke custom theme colors aur fonts define karo */
+@theme {
+  --color-darkBg: #0B0C10;
+  --color-cardBg: #121212;
+  --color-cardBorder: #1F2833;
+  --color-neonLime: #A3E635;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Oswald', sans-serif;
+}
+
+/* Global Styles */
+body {
+  background-color: var(--color-darkBg);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
